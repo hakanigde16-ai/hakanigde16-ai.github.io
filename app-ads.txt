@@ -6,4 +6,4 @@
 # 3. Upload it to the root of your developer website listed in Google Play Console:
 #    https://yourdomain.com/app-ads.txt  (must return HTTP 200 plain text).
 #
-# google.com, pub-5839756442049563, DIRECT, f08c47fec0942fa0
+ google.com, pub-5839756442049563, DIRECT, f08c47fec0942fa0
