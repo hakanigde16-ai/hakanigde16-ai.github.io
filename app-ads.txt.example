@@ -1,0 +1,9 @@
+# app-ads.txt template for Ghostly (Google Mobile Ads / AdMob)
+# ------------------------------------------------------------------
+# 1. Replace pub-XXXXXXXXXXXXXXXX below with your real AdMob Publisher ID
+#    from AdMob Console -> Settings -> Account information.
+# 2. Save this file as "app-ads.txt" (remove ".example").
+# 3. Upload it to the root of your developer website listed in Google Play Console:
+#    https://yourdomain.com/app-ads.txt  (must return HTTP 200 plain text).
+#
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
